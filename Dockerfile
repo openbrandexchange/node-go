@@ -6,7 +6,7 @@
 # LITESTREAM_REPLICA_URL is set. Base images are pinned by digest and kept
 # current by Dependabot.
 
-FROM --platform=$BUILDPLATFORM golang:1.26.11-alpine@sha256:ae52b5bc6ed045a9ed26ab03dc19327a802a9cc9aa8b27ed57f5c6b60579b0bb AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
